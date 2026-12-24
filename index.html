@@ -11,6 +11,16 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      :root{--primary:#0f766e;--accent:#b45309;--bg:#111827;--surface:#ffffff;--text:#1f2937;--muted:#4b5563;--border:#d1d5db}
+      body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+      .game-bar{position:fixed;top:0;left:0;right:0;z-index:9999;display:flex;align-items:center;gap:12px;padding:8px 16px;background:var(--surface);color:var(--text);border-bottom:1px solid var(--border);pointer-events:none}
+      .game-bar strong{font-size:16px}.game-bar span{color:var(--muted);font-size:14px}
+      .game-bar button{margin-left:auto;min-height:44px;padding:8px 16px;border:1px solid var(--primary);border-radius:8px;background:var(--primary);color:#fff;font:inherit;font-weight:600;cursor:pointer;pointer-events:auto}
+      .game-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+      @media(max-width:520px){.game-bar span{display:none}}
+    </style>
     <script src="4399.z.js"></script>
 
     <script>
@@ -151,6 +161,12 @@
 </head>
 
 <body>
+
+    <header class="game-bar">
+        <strong>Subway Surfers</strong>
+        <span>Loading may take a moment · ஏற்ற சிறிது நேரம் ஆகலாம்</span>
+        <button type="button" onclick="toggleFullscreen()">Fullscreen · முழுத்திரை</button>
+    </header>
 
     <script src="master-loader.js"></script>
 
